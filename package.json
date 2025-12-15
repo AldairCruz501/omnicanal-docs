@@ -1,0 +1,16 @@
+{
+  "name": "omnicanal-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "dependencies": {
+    "lucide-vue-next": "^0.561.0",
+    "markdown-it-container": "^4.0.0",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.25"
+  }
+}
